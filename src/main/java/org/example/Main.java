@@ -36,15 +36,33 @@ public class Main {
                     System.out.println("Selecciona una opcion:");
                     opcionSeleccionada=leerTeclado.nextInt();
 
-                    System.out.println("1. Digita tu cedula#️⃣:");
-                    cedula=leerTeclado.nextLine();
 
-                    System.out.println("2. Elige un plan de ejercicios🏋️‍♀️");
-                    planDeEjercicios=leerTeclado.nextLine();
 
-                    System.out.println("3. SALIR❌");
-                    salir=leerTeclado.nextLine();
-                    break;
+                    if (opcionSeleccionada==1){
+                        System.out.println("1. Digita tu cedula#️⃣");
+                        cedula=leerTeclado.nextLine();
+
+                        System.out.println("¿cual es tu cedula?");
+                        cedula=leerTeclado.nextLine();
+                    } else if (opcionSeleccionada==2) {
+                        System.out.println("2. Elige un plan de ejercicios🏋️‍♀️");
+                        System.out.println("¿cual es tu plan de ejercicios?");
+                        System.out.println("-pierna" +
+                                "-brazo" +
+                                "-abdomen" +
+                                "gluteo");
+                        planDeEjercicios=leerTeclado.nextLine();
+                    } else if (opcionSeleccionada==3) {
+                        System.out.println("3. SALIR❌");
+                        salir=leerTeclado.nextLine();
+                        System.out.println("Has elegido la opcion SALIR");
+                        break;
+                    }
+                    {
+
+
+                    }
+
                 }
 
             } else {
